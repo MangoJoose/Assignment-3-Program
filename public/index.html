@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Assignment 3</title>
+    </head>
+    <body>
+        <h1>Student App</h1>
+        <div>
+            <h2>Part 1: Get all Students:</h2>
+            <button id="getAllStudentsButton">Get All Students</button>
+            <p id="studentList">Student List:</p>
+        </div>
+        <div>
+            <h2>Part 2: Add a Student:</h2>
+            <form id="addStudentForm">
+                <label for="fname">First Name:</label><br>
+                <input type="text" id="fname" name="fname"><br>
+                <label for="lname">Last Name:</label><br>
+                <input type="text" id="lname" name="lname"><br>
+                <label for="email">email:</label><br>
+                <input type="text" id="email" name="email"><br>
+                <input type="submit" value="Add Student">
+            </form>
+        </div>
+        <div>
+            <h2>Part 3: Update a Student's Email:</h2>
+            <form id="updateEmailForm">
+                <label for="id">Student ID:</label><br>
+                <input type="text" id="id" name="id"><br>
+                <label for="email">New Email:</label><br>
+                <input type="text" id="email" name="email"><br>
+                <input type="submit" value="Change Email">
+            </form>
+        </div>
+        <div>
+            <h2>Part 4: Delete a Student</h2>
+            <form id="deleteStudentForm">
+                <label for="id">Student ID:</label><br>
+                <input type="text" id="id" name="id"><br>
+                <input type="submit" value="Delete Student">
+            </form>
+        </div>
+        <script src="main.js"></script>
+    </body>
+</html>
