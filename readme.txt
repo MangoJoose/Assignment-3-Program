@@ -15,3 +15,5 @@ All database operations are in db.js
 server.js contains server javascript that calls database functions based on API operations from the frontend
 index.html handles the webpage
 main.js contains the javascript associated with index.html
+
+Video Link: https://youtu.be/rB_Ampk4VUU
